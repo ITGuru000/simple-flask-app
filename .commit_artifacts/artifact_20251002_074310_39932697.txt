@@ -1,0 +1,2 @@
+Auto-generated artifact at 2025-10-02T07:43:10.746520
+Message: tweak build flags for prod (add utils.xml)
