@@ -1,0 +1,4 @@
+Auto-generated artifact at 2025-10-02T07:43:06.893353
+Message: return proper status code on error
+
+- Improved error handling (add utils.yml)
