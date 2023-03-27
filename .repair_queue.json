@@ -1,11 +1,1 @@
-[
-{
-"path": "E:\\Working_Space\\projects\\try myself\\GutHub-faker\\temp_github_simple-flask-app\\app\\templates\\admin\\manage_user.html",
-"index": 25,
-"lines": [
-"        <tr><td>Full name</td><td>{{ '%s %s' % (user.first_name, user.last_name) }}</td></tr>\n",
-"        <tr><td>Email address</td><td>{{ user.email }}</td></tr>\n",
-"        <tr><td>Account type</td><td>{{ user.role.name }}</td></tr>\n"
-]
-}
-]
+[]
