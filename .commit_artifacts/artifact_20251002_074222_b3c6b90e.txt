@@ -1,0 +1,4 @@
+Auto-generated artifact at 2025-10-02T07:42:22.169197
+Message: backfill tests around signup
+
+- Improved error handling (add utils.py)
