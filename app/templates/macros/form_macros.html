@@ -131,9 +131,6 @@
             <div class="ui radio checkbox">
                 {{ item }}
                 {{ item.label }}
-            </div>
-        {% endfor %}
-    {% elif field.type == 'SubmitField' %}
         {{ field(class='ui button') }}
     {% elif field.type == 'FormField' %}
         {{ render_form(field) }}

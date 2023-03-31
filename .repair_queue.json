@@ -1,1 +1,11 @@
-[]
+[
+{
+"path": "E:\\Working_Space\\projects\\try myself\\GutHub-faker\\temp_github_simple-flask-app\\app\\templates\\macros\\form_macros.html",
+"index": 133,
+"lines": [
+"            </div>\n",
+"        {% endfor %}\n",
+"    {% elif field.type == 'SubmitField' %}\n"
+]
+}
+]
