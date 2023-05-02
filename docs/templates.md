@@ -151,6 +151,7 @@ Example output:
 
 Render a message for the form. This is called from the render_form macro.
 
+Recall the get_flashed_messages method. It will get the flash message from
 the SESSION object with a given cateogory_filter. Within the render_form 
 macro, the flashes variable is set with attributes 'errors', 'success',
 'info', and 'warning'. The messages parameter for form_message contains the
