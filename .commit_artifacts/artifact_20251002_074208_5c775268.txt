@@ -1,0 +1,2 @@
+Auto-generated artifact at 2025-10-02T07:42:08.257268
+Message: add fixtures for common cases (add utils.py)
