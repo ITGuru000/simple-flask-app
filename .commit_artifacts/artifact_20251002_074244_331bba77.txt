@@ -1,0 +1,2 @@
+Auto-generated artifact at 2025-10-02T07:42:44.064137
+Message: wire a small integration test (add utils.yml)
