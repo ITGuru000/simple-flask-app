@@ -1,0 +1,2 @@
+Auto-generated artifact at 2025-10-02T07:42:09.968901
+Message: add fixtures for common cases (add utils.yml)
