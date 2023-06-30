@@ -78,3 +78,4 @@ def create_app(config):
     app.register_blueprint(admin_blueprint, url_prefix='/admin')
 
     return app
+
