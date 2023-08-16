@@ -1,0 +1,2 @@
+Auto-generated artifact at 2025-10-02T07:41:45.127331
+Message: adjust sprinkle comments in tricky bits (add utils.json)
